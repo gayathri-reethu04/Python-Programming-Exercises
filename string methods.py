@@ -1,0 +1,5 @@
+x=input("Enter string-1 : ")
+print("string upper() method : ",x.upper())
+print("string lower() method : ",x.lower())
+print("string title() method : ",x.title())
+print("string length method : ",len(x))
